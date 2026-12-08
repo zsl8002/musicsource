@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "source_project": {
+    "name": "lx-hub",
+    "repository": "https://github.com/zlyon/lx-hub",
+    "file": "builtin-repos.json",
+    "license": "CC BY-NC-ND 4.0",
+    "usage": "discovery-only; repositories are untrusted candidates and must be audited"
+  },
+  "candidate_repositories": [
+    "guoyue2010/lxmusic-",
+    "LXJ-George666/LXMusic-Yinyuan",
+    "Macrohard0001/lx-ikun-music-sources",
+    "NeoDtime/lxmusic-source3",
+    "haonanren118/jiexiang-Music-Source",
+    "pronii/lx-music-qdy-mini",
+    "wzh15802/lxmusic",
+    "ShaneLee-9/lx-music-source-merge",
+    "kayee0212/lx-music-yinyuan",
+    "luanmuc/lx-music-source",
+    "Lingeng27/lx-music-1010-source",
+    "shiliu6924/lx-music-source",
+    "fengs2021/lx-music-merged-source"
+  ]
+}
