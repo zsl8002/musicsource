@@ -41,4 +41,4 @@
 
 ## 构建
 
-GitHub Actions 在推送代码或手动运行时生成 ZIP 与 SHA256。打 tag（例如 `v1.0.0`）可生成 Release。
+GitHub Actions 在推送代码、每周定时或手动运行时执行发现/审计并发布 Release。打 tag（例如 `v1.0.0`）可生成版本 Release。
